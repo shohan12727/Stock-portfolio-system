@@ -1,7 +1,7 @@
 #include <stdint.h>
 #include "app.h"
 
-/* Small, self-contained SHA-256 (FIPS 180-4). No external library needed. */
+/* Small, self-contained SHA-256 (FIPS 180-4). */
 
 #define ROTR(x, n) (((x) >> (n)) | ((x) << (32 - (n))))
 

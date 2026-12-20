@@ -41,7 +41,7 @@ void free_all_data(void) {
 void quit_on_eof(void) {
     save_all_data();
     free_all_data();
-    printf("\nInput closed. Data saved. Goodbye!\n");
+    printf("\nInput closed. Data saved. \n");
     exit(0);
 }
 
