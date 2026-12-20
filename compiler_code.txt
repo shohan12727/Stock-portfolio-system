@@ -1,0 +1,2 @@
+gcc -Wall -Wextra -Iinclude main.c src/sha256.c src/investor.c src/report.c src/stock.c src/admin.c src/transaction.c src/storage.c src/portfolio.c -o portfolio.exe
+

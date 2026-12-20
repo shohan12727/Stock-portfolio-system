@@ -1,0 +1,4 @@
+# id|investor_id|type|symbol|quantity|price|total|realized_pl|timestamp
+1|2|BUY|AAPL|2|225.50|451.00|0.00|2026-12-20 02:11:48
+2|2|BUY|GOOGL|3|185.75|557.25|0.00|2026-12-20 07:12:54
+3|2|SELL|GOOGL|1|185.75|185.75|0.00|2026-12-20 07:13:37

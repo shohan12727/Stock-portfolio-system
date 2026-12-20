@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "cppbuild",
+      "label": "Build with GCC",
+      "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "args": [
+        "-fdiagnostics-color=always",
+        "-g",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-I",
+        "${workspaceFolder}\\include",
+        "${workspaceFolder}\\main.c",
+        "${workspaceFolder}\\src\\investor.c",
+        "${workspaceFolder}\\src\\stock.c",
+        "${workspaceFolder}\\src\\portfolio.c",
+        "${workspaceFolder}\\src\\transaction.c",
+        "${workspaceFolder}\\src\\report.c",
+        "${workspaceFolder}\\src\\storage.c",
+        "${workspaceFolder}\\src\\sha256.c",
+        "${workspaceFolder}\\src\\admin.c",
+        "-o",
+        "${workspaceFolder}\\stock_manager.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

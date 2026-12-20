@@ -1,0 +1,7 @@
+# symbol|company|price
+AAPL|Apple Inc.|225.50
+MSFT|Microsoft Corp.|415.20
+GOOGL|Alphabet Inc.|200.00
+AMZN|Amazon.com Inc.|215.30
+NVDA|NVIDIA Corp.|142.80
+TSLA|Tesla Inc.|330.10

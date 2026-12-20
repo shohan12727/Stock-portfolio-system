@@ -1,0 +1,3 @@
+# id|role|name|email|salt|password_hash|cash|total_deposited
+1|admin|Ashraful Islam Shohan|aishohan001@gmail.com|e0c3cb172a5ec2235fa71b97efcf8ec0|3e6ef964a947727f839dc389a944c703b1854475f2c43f602976742da72a2c0a|0.00|0.00
+2|investor|King Shohan|king@gmail.com|ee596f2defea28cdcab14ffd292b8d58|2bae13515ce1bd4aa6baa5260a84554b5f4728803de76cc255b775f0cb0f711b|29177.50|30000.00

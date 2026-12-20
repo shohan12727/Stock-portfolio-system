@@ -1,0 +1,125 @@
+Stock Portfolio Management System
+
+Build a simplified stock trading simulator.
+- Register investors.
+- Maintain virtual cash balances.
+- Buy and sell stocks.
+- Track portfolio performance.
+- Calculate profit and loss.
+- Generate daily portfolio reports.
+- Maintain transaction records.
+
+
+
+rewriting flow: 
+
+Stock-Portfolio/
+│
+├── main.c
+├── app.h
+│
+├── auth.c
+├── stock.c
+├── portfolio.c
+├── transaction.c
+├── report.c
+├── storage.c
+├── utils.c
+│
+└── data/
+    ├── investors.dat
+    ├── holdings.dat
+    └── transactions.dat
+
+
+    Development roadmap
+1. Phase 1 — Basic C foundation
+   
+   Learn and implement:
+   - Header files
+   - #include
+   - Functions
+   - struct
+   - Global variables
+   - Function declarations
+   Start here
+2. Phase 2 — Investor structure
+   
+   Implement the Investor structure and create investor records.
+   
+   Learn:
+   - Structures
+   - Pointers
+   - Dynamic memory allocation
+   - malloc()
+   - free()
+3. Phase 3 — Registration
+   
+   Implement:
+   - Read investor information
+   - Validate input
+   - Check duplicate email
+   - Generate investor ID
+   - Insert investor into linked list
+4. Phase 4 — Login and authentication
+   
+   Implement:
+   - Email and password verification
+   - Return matching investor pointer
+   - Handle invalid login
+   Learn linked-list traversal.
+5. Phase 5 — Stock market
+   
+   Implement:
+   - Stock structure
+   - Static stock array
+   - Display stocks
+   - Search stocks by symbol
+   Learn arrays of structures and string comparison.
+6. Phase 6 — Portfolio management
+   
+   Implement:
+   - Holding structure
+   - Find existing holding
+   - Buy stocks
+   - Sell stocks
+   - Update cash balance
+   - Update stock quantities
+   This is one of the most important phases.
+7. Phase 7 — Transaction management
+   
+   Implement:
+   - Transaction structure
+   - Generate transaction ID
+   - Record BUY and SELL
+   - Display transaction history
+   Learn linked lists and timestamps.
+8. Phase 8 — File handling
+   
+   Implement:
+   - Save investor records
+   - Load investor records
+   - Save holdings
+   - Load holdings
+   - Save transactions
+   - Load transactions
+   Learn fopen, fread, fwrite, fclose.
+9. Phase 9 — Financial calculations
+   
+   Implement:
+   - Market value
+   - Cost basis
+   - Unrealized profit/loss
+   - Realized profit/loss
+   - Portfolio report
+   Learn mathematical logic and aggregation.
+10. Phase 10 — Integration and testing
+    
+    Implement:
+    - Main menu
+    - Investor dashboard
+    - Logout
+    - Exit
+    - Data cleanup
+    - Error handling
+    Test the complete application.
