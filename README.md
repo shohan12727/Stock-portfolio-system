@@ -1,6 +1,6 @@
 # Stock Portfolio Management System
 
-A terminal-based stock trading simulator written in standard C99. It keeps linked lists in memory and saves everything to **readable .txt files**.
+A terminal-based stock trading simulator written in standard C. It keeps linked lists in memory and saves everything to **readable .txt files**.
 
 ## Features
 - Investor registration and login (passwords are hashed, never stored)
